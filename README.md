@@ -17,12 +17,12 @@ A collection of four personal productivity applications by [TruongZTrinh](https:
 
 | Application | Purpose | Platforms | Current preview |
 | --- | --- | --- | --- |
-| **Smart Expense** | Track VND income and expenses; turn banking screenshots and documents into editable transaction drafts. | Android, web | Android 0.4.0 / web 0.3.0 |
+| **[Smart Expense](https://github.com/TruongZTrinh/smart-expense)** | Track VND income and expenses; turn banking screenshots and documents into editable transaction drafts. | Android, web | Android 0.4.0 / web 0.3.0 |
 | **File Hub** | Transfer files and text over a local network with explicit pairing, recipient approval, and integrity checks. | Windows, Android | 0.2.0 |
 | **Content Hub** | Match media with captions, organize a content library, and prepare posts for manual publishing. | Android, web | Android 0.3.1 / web 0.3.2 |
 | **Account Hub** | Organize digital account records, relationships, subscriptions, and trial or expiration reminders. | Android, web | 0.3.0 |
 
-These are development previews. Application source and release downloads will be linked here as each separate repository is published. This overview does not provide hosted applications or downloadable builds yet.
+These are development previews. [Smart Expense source](https://github.com/TruongZTrinh/smart-expense) is available now. The remaining application repositories and release downloads will be linked as they are published. This overview does not provide hosted applications or downloadable builds yet.
 
 ## Mobile preview
 
@@ -71,7 +71,7 @@ content-hub             Content library and publishing preparation
 account-hub             Account and subscription organization
 ```
 
-The application names above describe the intended GitHub repository layout; their remote links are not published here yet. No submodules or duplicated application source are needed in this overview.
+Smart Expense has its own [source repository](https://github.com/TruongZTrinh/smart-expense). The remaining application names describe the planned GitHub layout. No submodules or duplicated application source are needed in this overview.
 
 Shared design principles:
 
@@ -89,7 +89,7 @@ Preview status does not imply production readiness. Physical-device security, ac
 
 ## Roadmap
 
-- Publish the separate application repositories with reproducible setup instructions and focused technical documentation.
+- Publish the remaining three application repositories with reproducible setup instructions and focused technical documentation.
 - Link versioned preview downloads and validation notes from each application repository.
 - Complete physical-device and real-world acceptance, including accessibility and recovery behavior.
 - Continue improving each standalone application before introducing cross-app integration.
