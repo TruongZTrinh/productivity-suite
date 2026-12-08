@@ -1,0 +1,21 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Generated output and local tooling
+node_modules/
+artifacts/
+build/
+dist/
+.test-tmp/
+.test-runtime/
+*.apk
+*.aab
+*.log
+.DS_Store
+Thumbs.db
