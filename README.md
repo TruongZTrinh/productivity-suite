@@ -13,14 +13,18 @@ A collection of four personal productivity applications by [TruongZTrinh](https:
 
 **Productivity first. Standalone first. Integration ready.**
 
+## Continue development on another PC
+
+Read the [cross-PC handoff](docs/CONTINUE_ON_ANOTHER_PC.md) for the current implementation state, fresh CI results, clone/setup commands, private signing/data transfer checklist, and a ready-to-paste resume prompt. A [machine-readable snapshot](docs/handoff-state-2026-12-08.json) records the app source heads and evidence boundaries.
+
 ## Applications
 
-| Application | Purpose | Platforms | Current preview |
-| --- | --- | --- | --- |
-| **[Smart Expense](https://github.com/TruongZTrinh/smart-expense)** | Track VND income and expenses; turn banking screenshots and documents into editable transaction drafts. | Android, web | Android 0.4.0 / web 0.3.0 |
-| **[File Hub](https://github.com/TruongZTrinh/file-hub)** | Transfer files and text over a local network with explicit pairing, recipient approval, and integrity checks. | Windows, Android | 0.2.0 |
-| **[Content Hub](https://github.com/TruongZTrinh/content-hub)** | Match media with captions, organize a content library, and prepare posts for manual publishing. | Android, web | Android 0.3.1 / web 0.3.2 |
-| **[Account Hub](https://github.com/TruongZTrinh/account-hub)** | Organize digital account records, relationships, subscriptions, and trial or expiration reminders. | Android, web | 0.3.0 |
+| Application                                                        | Purpose                                                                                                       | Platforms        | Current preview           |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- | ---------------- | ------------------------- |
+| **[Smart Expense](https://github.com/TruongZTrinh/smart-expense)** | Track VND income and expenses; turn banking screenshots and documents into editable transaction drafts.       | Android, web     | Android 0.4.0 / web 0.3.0 |
+| **[File Hub](https://github.com/TruongZTrinh/file-hub)**           | Transfer files and text over a local network with explicit pairing, recipient approval, and integrity checks. | Windows, Android | 0.2.0                     |
+| **[Content Hub](https://github.com/TruongZTrinh/content-hub)**     | Match media with captions, organize a content library, and prepare posts for manual publishing.               | Android, web     | Android 0.3.1 / web 0.3.2 |
+| **[Account Hub](https://github.com/TruongZTrinh/account-hub)**     | Organize digital account records, relationships, subscriptions, and trial or expiration reminders.            | Android, web     | 0.3.0                     |
 
 These are development previews. All four application source repositories are available: [Smart Expense](https://github.com/TruongZTrinh/smart-expense), [File Hub](https://github.com/TruongZTrinh/file-hub), [Content Hub](https://github.com/TruongZTrinh/content-hub), and [Account Hub](https://github.com/TruongZTrinh/account-hub). Release downloads will be linked when they are published. This overview does not provide hosted applications or downloadable builds yet.
 

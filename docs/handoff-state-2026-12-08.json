@@ -1,0 +1,399 @@
+{
+  "handoffDate": "2026-12-08",
+  "overviewRepository": "https://github.com/TruongZTrinh/productivity-suite",
+  "scope": ["SmartExpense", "FileHub", "ContentHub", "AccountHub"],
+  "allFourAppSourceRepositoriesPublished": true,
+  "productionReadinessClaimed": false,
+  "apps": [
+    {
+      "name": "SmartExpense",
+      "repository": "https://github.com/TruongZTrinh/smart-expense",
+      "cloneDirectory": "SmartExpense",
+      "branch": "main",
+      "sourceHead": "e8398301163e5b4318084986672de79ecf76bb73",
+      "previewVersions": {
+        "android": "0.4.0",
+        "web": "0.3.0"
+      },
+      "webDevPort": 3100,
+      "historicalLocalUnitTestsPassed": 57,
+      "ci": {
+        "conclusion": "failure",
+        "updatedAt": "2026-12-08T02:41:29Z",
+        "repo": "smart-expense",
+        "head": "e8398301163e5b4318084986672de79ecf76bb73",
+        "steps": [
+          {
+            "name": "Set up job",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm/action-setup@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm install --frozen-lockfile",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm typecheck",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm test",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm --filter @expense/web build",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm --filter @expense/mobile build",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm exec playwright install --with-deps chromium",
+            "conclusion": "failure"
+          },
+          {
+            "name": "Run pnpm test:e2e",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Post Run pnpm/action-setup@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "conclusion": "success"
+          }
+        ],
+        "status": "completed",
+        "url": "https://github.com/TruongZTrinh/smart-expense/actions/runs/47972580429"
+      },
+      "localAndroidArtifact": {
+        "path": "artifacts/android/smart-expense-0.4.0-preview-arm64.apk",
+        "sha256": "acbbdf98c4f1ac72eb6717f37ca4c97df1671a6fb2435a313e0ebd4aac4925fd",
+        "publishedToGithub": false
+      },
+      "localSigningFileToPreservePrivately": "apps/mobile/android/app/debug.keystore",
+      "signingFileContentsIncluded": false
+    },
+    {
+      "name": "FileHub",
+      "repository": "https://github.com/TruongZTrinh/file-hub",
+      "cloneDirectory": "FileHub",
+      "branch": "main",
+      "sourceHead": "39e7afa6c87c8b858091dd246d8c006648d198ee",
+      "previewVersions": {
+        "windows": "0.2.0",
+        "android": "0.2.0"
+      },
+      "webDevPort": null,
+      "historicalLocalUnitTestsPassed": 17,
+      "ci": {
+        "conclusion": "success",
+        "updatedAt": "2026-12-08T02:46:00Z",
+        "repo": "file-hub",
+        "head": "39e7afa6c87c8b858091dd246d8c006648d198ee",
+        "steps": [
+          {
+            "name": "Set up job",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm/action-setup@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm install --frozen-lockfile",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm exec install-electron",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm typecheck",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm test",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm build",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run node scripts/verify-electron.mjs",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run pnpm/action-setup@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "conclusion": "success"
+          }
+        ],
+        "status": "completed",
+        "url": "https://github.com/TruongZTrinh/file-hub/actions/runs/47973241057"
+      },
+      "localAndroidArtifact": {
+        "path": "artifacts/android/file-hub-0.2.0-preview.apk",
+        "sha256": "e9c11ab97a15650a390613a5b4cb1f698ce935b0c33b1a2c497f542d95967e5c",
+        "publishedToGithub": false
+      },
+      "localSigningFileToPreservePrivately": ".test-runtime/android-home/debug.keystore",
+      "signingFileContentsIncluded": false
+    },
+    {
+      "name": "ContentHub",
+      "repository": "https://github.com/TruongZTrinh/content-hub",
+      "cloneDirectory": "ContentHub",
+      "branch": "main",
+      "sourceHead": "b62cf79a3bdc6dd6cb5cc036ddb741dd37a97d68",
+      "previewVersions": {
+        "android": "0.3.1",
+        "web": "0.3.2"
+      },
+      "webDevPort": 3300,
+      "historicalLocalUnitTestsPassed": 36,
+      "ci": {
+        "conclusion": "failure",
+        "updatedAt": "2026-12-08T02:49:17Z",
+        "repo": "content-hub",
+        "head": "b62cf79a3bdc6dd6cb5cc036ddb741dd37a97d68",
+        "steps": [
+          {
+            "name": "Set up job",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm/action-setup@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm install --frozen-lockfile",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm format:check",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm typecheck",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm test",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm exec playwright install --with-deps chromium",
+            "conclusion": "failure"
+          },
+          {
+            "name": "Run pnpm test:e2e",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Run pnpm build",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Run pnpm test:offline",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Post Run pnpm/action-setup@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "conclusion": "success"
+          }
+        ],
+        "status": "completed",
+        "url": "https://github.com/TruongZTrinh/content-hub/actions/runs/47973828933"
+      },
+      "localAndroidArtifact": {
+        "path": "artifacts/android/content-hub-0.3.1-preview-arm64.apk",
+        "sha256": "9658e4a3fc462f7f7bd669f0f1b205a69f3013c03c9a31fab62fcfe02707d164",
+        "publishedToGithub": false
+      },
+      "localSigningFileToPreservePrivately": "apps/mobile/android/app/debug.keystore",
+      "signingFileContentsIncluded": false
+    },
+    {
+      "name": "AccountHub",
+      "repository": "https://github.com/TruongZTrinh/account-hub",
+      "cloneDirectory": "AccountHub",
+      "branch": "main",
+      "sourceHead": "ec10996fd43b68d8d6ac0f998a2b0e6ac75bc878",
+      "previewVersions": {
+        "android": "0.3.0",
+        "web": "0.3.0"
+      },
+      "webDevPort": 3200,
+      "historicalLocalUnitTestsPassed": 33,
+      "ci": {
+        "conclusion": "failure",
+        "updatedAt": "2026-12-08T02:53:26Z",
+        "repo": "account-hub",
+        "head": "ec10996fd43b68d8d6ac0f998a2b0e6ac75bc878",
+        "steps": [
+          {
+            "name": "Set up job",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm/action-setup@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm install --frozen-lockfile",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm format:check",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm typecheck",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm test",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm exec playwright install --with-deps chromium",
+            "conclusion": "failure"
+          },
+          {
+            "name": "Run pnpm test:e2e",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Run pnpm build",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Run pnpm test:offline",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Post Run pnpm/action-setup@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "conclusion": "success"
+          }
+        ],
+        "status": "completed",
+        "url": "https://github.com/TruongZTrinh/account-hub/actions/runs/47974355684"
+      },
+      "localAndroidArtifact": {
+        "path": "artifacts/android/account-hub-0.3.0-preview-arm64.apk",
+        "sha256": "8df5a6442c4a793af7a32153f1d0971de52a5a59f8b63133f7e565c882ff44cc",
+        "publishedToGithub": false
+      },
+      "localSigningFileToPreservePrivately": "apps/mobile/android/app/debug.keystore",
+      "signingFileContentsIncluded": false
+    }
+  ],
+  "uncommittedWork": [
+    {
+      "app": "FileHub",
+      "path": "docs/dependency-audit.json",
+      "status": "pre-existing untracked file; preserve separately, not published"
+    }
+  ],
+  "nextPriorities": [
+    "Investigate Chromium/Playwright installation failures in the three Ubuntu workflows; inspect logs before choosing a fix and keep meaningful browser checks.",
+    "Finish the exact-final SmartExpense 0.4.0 OCR/review/save runtime smoke on an adequately resourced emulator.",
+    "Owner re-imports the original MB image after discarding an old unsaved uncertain draft; review amount/date/account before saving.",
+    "Complete physical-device, biometric/security, accessibility and OS lifecycle acceptance for the relevant apps."
+  ],
+  "notInGit": [
+    "Existing APK/portable/web artifacts and delivery folder",
+    "Android signing keystores and private test state",
+    "User vaults, private backups and machine credentials",
+    "Parent-only engineering/audit/checkpoint files",
+    "Pre-existing untracked FileHub dependency audit"
+  ],
+  "notes": [
+    "Source heads describe current published code/docs; APK build source commits are separately recorded in artifact receipts.",
+    "Historical local checks and fresh GitHub CI results are distinct.",
+    "Profile pins, hosted apps, public binary releases and production/store signing were not configured.",
+    "FIORA and other suite apps remain outside the current work scope."
+  ]
+}
