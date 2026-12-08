@@ -20,9 +20,9 @@ A collection of four personal productivity applications by [TruongZTrinh](https:
 | **[Smart Expense](https://github.com/TruongZTrinh/smart-expense)** | Track VND income and expenses; turn banking screenshots and documents into editable transaction drafts. | Android, web | Android 0.4.0 / web 0.3.0 |
 | **[File Hub](https://github.com/TruongZTrinh/file-hub)** | Transfer files and text over a local network with explicit pairing, recipient approval, and integrity checks. | Windows, Android | 0.2.0 |
 | **[Content Hub](https://github.com/TruongZTrinh/content-hub)** | Match media with captions, organize a content library, and prepare posts for manual publishing. | Android, web | Android 0.3.1 / web 0.3.2 |
-| **Account Hub** | Organize digital account records, relationships, subscriptions, and trial or expiration reminders. | Android, web | 0.3.0 |
+| **[Account Hub](https://github.com/TruongZTrinh/account-hub)** | Organize digital account records, relationships, subscriptions, and trial or expiration reminders. | Android, web | 0.3.0 |
 
-These are development previews. [Smart Expense](https://github.com/TruongZTrinh/smart-expense), [File Hub](https://github.com/TruongZTrinh/file-hub), and [Content Hub](https://github.com/TruongZTrinh/content-hub) source repositories are available now. The remaining application repositories and release downloads will be linked as they are published. This overview does not provide hosted applications or downloadable builds yet.
+These are development previews. All four application source repositories are available: [Smart Expense](https://github.com/TruongZTrinh/smart-expense), [File Hub](https://github.com/TruongZTrinh/file-hub), [Content Hub](https://github.com/TruongZTrinh/content-hub), and [Account Hub](https://github.com/TruongZTrinh/account-hub). Release downloads will be linked when they are published. This overview does not provide hosted applications or downloadable builds yet.
 
 ## Mobile preview
 
@@ -71,7 +71,7 @@ content-hub             Content library and publishing preparation
 account-hub             Account and subscription organization
 ```
 
-[Smart Expense](https://github.com/TruongZTrinh/smart-expense), [File Hub](https://github.com/TruongZTrinh/file-hub), and [Content Hub](https://github.com/TruongZTrinh/content-hub) have separate source repositories. Account Hub describes the remaining planned repository. No submodules or duplicated application source are needed in this overview.
+Each application above has its own published source repository. The overview links to those repositories and keeps only curated project descriptions and screenshots. No submodules or duplicated application source are needed in this overview.
 
 Shared design principles:
 
@@ -89,7 +89,7 @@ Preview status does not imply production readiness. Physical-device security, ac
 
 ## Roadmap
 
-- Publish the remaining Account Hub repository with reproducible setup instructions and focused technical documentation.
+- Maintain reproducible setup instructions, technical documentation, and CI in each application repository.
 - Link versioned preview downloads and validation notes from each application repository.
 - Complete physical-device and real-world acceptance, including accessibility and recovery behavior.
 - Continue improving each standalone application before introducing cross-app integration.
