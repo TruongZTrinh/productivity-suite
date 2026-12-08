@@ -10,7 +10,7 @@
       "repository": "https://github.com/TruongZTrinh/smart-expense",
       "cloneDirectory": "SmartExpense",
       "branch": "main",
-      "sourceHead": "e8398301163e5b4318084986672de79ecf76bb73",
+      "sourceHead": "e003367e9799f6f7ec7ca2e5178b329d3f828df0",
       "previewVersions": {
         "android": "0.4.0",
         "web": "0.3.0"
@@ -18,10 +18,12 @@
       "webDevPort": 3100,
       "historicalLocalUnitTestsPassed": 57,
       "ci": {
-        "conclusion": "failure",
-        "updatedAt": "2026-12-08T02:41:29Z",
         "repo": "smart-expense",
-        "head": "e8398301163e5b4318084986672de79ecf76bb73",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/TruongZTrinh/smart-expense/actions/runs/47977626666",
+        "head": "e003367e9799f6f7ec7ca2e5178b329d3f828df0",
+        "updatedAt": "2026-12-08T03:19:45Z",
         "steps": [
           {
             "name": "Set up job",
@@ -61,15 +63,15 @@
           },
           {
             "name": "Run pnpm exec playwright install --with-deps chromium",
-            "conclusion": "failure"
+            "conclusion": "success"
           },
           {
             "name": "Run pnpm test:e2e",
-            "conclusion": "skipped"
+            "conclusion": "success"
           },
           {
             "name": "Post Run actions/setup-node@v4",
-            "conclusion": "skipped"
+            "conclusion": "success"
           },
           {
             "name": "Post Run pnpm/action-setup@v4",
@@ -84,8 +86,10 @@
             "conclusion": "success"
           }
         ],
-        "status": "completed",
-        "url": "https://github.com/TruongZTrinh/smart-expense/actions/runs/47972580429"
+        "verifiedPassingTestSummary": {
+          "unitTestsPassed": 57,
+          "browserTestsPassed": 18
+        }
       },
       "localAndroidArtifact": {
         "path": "artifacts/android/smart-expense-0.4.0-preview-arm64.apk",
@@ -186,7 +190,7 @@
       "repository": "https://github.com/TruongZTrinh/content-hub",
       "cloneDirectory": "ContentHub",
       "branch": "main",
-      "sourceHead": "b62cf79a3bdc6dd6cb5cc036ddb741dd37a97d68",
+      "sourceHead": "e342d2b3c9ac12e2d99b85a6c8ae0270ca49c663",
       "previewVersions": {
         "android": "0.3.1",
         "web": "0.3.2"
@@ -194,10 +198,12 @@
       "webDevPort": 3300,
       "historicalLocalUnitTestsPassed": 36,
       "ci": {
-        "conclusion": "failure",
-        "updatedAt": "2026-12-08T02:49:17Z",
         "repo": "content-hub",
-        "head": "b62cf79a3bdc6dd6cb5cc036ddb741dd37a97d68",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/TruongZTrinh/content-hub/actions/runs/47976895969",
+        "head": "e342d2b3c9ac12e2d99b85a6c8ae0270ca49c663",
+        "updatedAt": "2026-12-08T03:14:21Z",
         "steps": [
           {
             "name": "Set up job",
@@ -233,23 +239,23 @@
           },
           {
             "name": "Run pnpm exec playwright install --with-deps chromium",
-            "conclusion": "failure"
+            "conclusion": "success"
           },
           {
             "name": "Run pnpm test:e2e",
-            "conclusion": "skipped"
+            "conclusion": "success"
           },
           {
             "name": "Run pnpm build",
-            "conclusion": "skipped"
+            "conclusion": "success"
           },
           {
             "name": "Run pnpm test:offline",
-            "conclusion": "skipped"
+            "conclusion": "success"
           },
           {
             "name": "Post Run actions/setup-node@v4",
-            "conclusion": "skipped"
+            "conclusion": "success"
           },
           {
             "name": "Post Run pnpm/action-setup@v4",
@@ -264,8 +270,11 @@
             "conclusion": "success"
           }
         ],
-        "status": "completed",
-        "url": "https://github.com/TruongZTrinh/content-hub/actions/runs/47973828933"
+        "verifiedPassingTestSummary": {
+          "unitTestsPassed": 36,
+          "browserTestsPassed": 14,
+          "offlineTestsPassed": 2
+        }
       },
       "localAndroidArtifact": {
         "path": "artifacts/android/content-hub-0.3.1-preview-arm64.apk",
@@ -280,7 +289,7 @@
       "repository": "https://github.com/TruongZTrinh/account-hub",
       "cloneDirectory": "AccountHub",
       "branch": "main",
-      "sourceHead": "ec10996fd43b68d8d6ac0f998a2b0e6ac75bc878",
+      "sourceHead": "12e5cccdbe7059dfa8778dfdfe60b0ea1f1fa116",
       "previewVersions": {
         "android": "0.3.0",
         "web": "0.3.0"
@@ -288,10 +297,12 @@
       "webDevPort": 3200,
       "historicalLocalUnitTestsPassed": 33,
       "ci": {
-        "conclusion": "failure",
-        "updatedAt": "2026-12-08T02:53:26Z",
         "repo": "account-hub",
-        "head": "ec10996fd43b68d8d6ac0f998a2b0e6ac75bc878",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/TruongZTrinh/account-hub/actions/runs/47976325552",
+        "head": "12e5cccdbe7059dfa8778dfdfe60b0ea1f1fa116",
+        "updatedAt": "2026-12-08T03:09:44Z",
         "steps": [
           {
             "name": "Set up job",
@@ -327,23 +338,23 @@
           },
           {
             "name": "Run pnpm exec playwright install --with-deps chromium",
-            "conclusion": "failure"
+            "conclusion": "success"
           },
           {
             "name": "Run pnpm test:e2e",
-            "conclusion": "skipped"
+            "conclusion": "success"
           },
           {
             "name": "Run pnpm build",
-            "conclusion": "skipped"
+            "conclusion": "success"
           },
           {
             "name": "Run pnpm test:offline",
-            "conclusion": "skipped"
+            "conclusion": "success"
           },
           {
             "name": "Post Run actions/setup-node@v4",
-            "conclusion": "skipped"
+            "conclusion": "success"
           },
           {
             "name": "Post Run pnpm/action-setup@v4",
@@ -358,8 +369,11 @@
             "conclusion": "success"
           }
         ],
-        "status": "completed",
-        "url": "https://github.com/TruongZTrinh/account-hub/actions/runs/47974355684"
+        "verifiedPassingTestSummary": {
+          "unitTestsPassed": 33,
+          "browserTestsPassed": 8,
+          "offlineTestsPassed": 1
+        }
       },
       "localAndroidArtifact": {
         "path": "artifacts/android/account-hub-0.3.0-preview-arm64.apk",
@@ -378,8 +392,8 @@
     }
   ],
   "nextPriorities": [
-    "Investigate Chromium/Playwright installation failures in the three Ubuntu workflows; inspect logs before choosing a fix and keep meaningful browser checks.",
-    "Finish the exact-final SmartExpense 0.4.0 OCR/review/save runtime smoke on an adequately resourced emulator.",
+    "Keep all four workflows green; verify current main before continuing.",
+    "Finish the exact-final SmartExpense 0.4.0 native OCR/review/save smoke on an adequately resourced emulator.",
     "Owner re-imports the original MB image after discarding an old unsaved uncertain draft; review amount/date/account before saving.",
     "Complete physical-device, biometric/security, accessibility and OS lifecycle acceptance for the relevant apps."
   ],
@@ -395,5 +409,14 @@
     "Historical local checks and fresh GitHub CI results are distinct.",
     "Profile pins, hosted apps, public binary releases and production/store signing were not configured.",
     "FIORA and other suite apps remain outside the current work scope."
-  ]
+  ],
+  "ciFixes": {
+    "date": "2026-12-08",
+    "allFourAppWorkflowsPassed": true,
+    "runner": "Three Ubuntu workflows pinned to ubuntu-24.04; Playwright 1.58.2 cannot install Chromium dependencies on ubuntu26.04-x64.",
+    "contentHub": "Selected-filter backgrounds switch atomically with theme text; preserve transform feedback. Existing six-state carousel accessibility checks retained and passed.",
+    "smartExpense": "Web dev/build now prepare local OCR and PDF assets before Next.js, fixing missing resources in a fresh clone. Clean empty-directory asset generation checked; complete existing OCR/PDF/offline browser suite retained.",
+    "previewArtifactsRebuilt": false,
+    "nativeAcceptanceStillOpen": true
+  }
 }

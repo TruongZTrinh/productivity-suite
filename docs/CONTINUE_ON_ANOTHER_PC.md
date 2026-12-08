@@ -16,10 +16,10 @@ Handoff date: **December 8, 2026**. This is the current resume point for the fou
 
 | Application   | Repository                                                     | Published source head | Current local preview     |
 | ------------- | -------------------------------------------------------------- | --------------------- | ------------------------- |
-| Smart Expense | [smart-expense](https://github.com/TruongZTrinh/smart-expense) | `e839830`             | Android 0.4.0 / web 0.3.0 |
+| Smart Expense | [smart-expense](https://github.com/TruongZTrinh/smart-expense) | `e003367`             | Android 0.4.0 / web 0.3.0 |
 | File Hub      | [file-hub](https://github.com/TruongZTrinh/file-hub)           | `39e7afa`             | Windows/Android 0.2.0     |
-| Content Hub   | [content-hub](https://github.com/TruongZTrinh/content-hub)     | `b62cf79`             | Android 0.3.1 / web 0.3.2 |
-| Account Hub   | [account-hub](https://github.com/TruongZTrinh/account-hub)     | `ec10996`             | Android/web 0.3.0         |
+| Content Hub   | [content-hub](https://github.com/TruongZTrinh/content-hub)     | `e342d2b`             | Android 0.3.1 / web 0.3.2 |
+| Account Hub   | [account-hub](https://github.com/TruongZTrinh/account-hub)     | `12e5ccc`             | Android/web 0.3.0         |
 
 Full commit IDs, artifact hashes, CI steps and clone-directory mappings are in [the machine-readable snapshot](handoff-state-2026-12-08.json). Published source heads include later documentation changes; existing APKs have their own build-source commits in the app receipts.
 
@@ -69,16 +69,18 @@ Read [preview](https://github.com/TruongZTrinh/account-hub/blob/main/docs/PREVIE
 
 ## Fresh GitHub CI snapshot
 
-Checked December 8, 2026 for the source heads above. These replace the earlier in-progress reports; follow the links for later results.
+Updated December 8, 2026 after the requested CI repair. All four application workflows passed for the source heads above. These results supersede the earlier failed/in-progress snapshots; follow the links for later runs.
 
-| Application                                                                             | Result     | Observed boundary                                           |
-| --------------------------------------------------------------------------------------- | ---------- | ----------------------------------------------------------- |
-| [File Hub](https://github.com/TruongZTrinh/file-hub/actions/runs/47973241057)           | **Passed** | Windows validation workflow completed.                      |
-| [Smart Expense](https://github.com/TruongZTrinh/smart-expense/actions/runs/47972580429) | **Failed** | `pnpm exec playwright install --with-deps chromium` failed. |
-| [Content Hub](https://github.com/TruongZTrinh/content-hub/actions/runs/47973828933)     | **Failed** | Same Chromium installation step failed.                     |
-| [Account Hub](https://github.com/TruongZTrinh/account-hub/actions/runs/47974355684)     | **Failed** | Same Chromium installation step failed.                     |
+| Application  | Result     | Run                                                                                |
+| ------------ | ---------- | ---------------------------------------------------------------------------------- |
+| SmartExpense | **Passed** | [Workflow](https://github.com/TruongZTrinh/smart-expense/actions/runs/47977626666) |
+| FileHub      | **Passed** | [Workflow](https://github.com/TruongZTrinh/file-hub/actions/runs/47973241057)      |
+| ContentHub   | **Passed** | [Workflow](https://github.com/TruongZTrinh/content-hub/actions/runs/47976895969)   |
+| AccountHub   | **Passed** | [Workflow](https://github.com/TruongZTrinh/account-hub/actions/runs/47976325552)   |
 
-The three failed workflows did not complete their later browser journeys. Their precise installer root cause has not been diagnosed; inspect the logs before changing dependencies or workflow configuration. Keep browser coverage rather than bypassing it. Historical local test/build passes do not establish a GitHub CI pass.
+The initial three Ubuntu failures were caused by `ubuntu-latest` selecting Ubuntu 26.04, unsupported by pinned Playwright 1.58.2. The workflows now use `ubuntu-24.04`. Once browser checks ran, Content Hub exposed a transient selected-filter contrast issue during theme changes; its background now switches together with text. Smart Expense exposed omitted local OCR assets in a fresh clone; dev/build now prepare OCR and PDF resources automatically. Existing tests were retained.
+
+Completed GitHub logs show Smart Expense: 57 unit + 18 browser tests; Content Hub: 36 unit + 14 browser + 2 offline tests; Account Hub: 33 unit + 8 browser + 1 offline test. Full source checks, browser tests and configured exports/offline checks passed on GitHub. These CI results do not verify physical Android behavior. Existing packaged APK/web previews were not rebuilt for the runner, web CSS or asset-setup follow-ups.
 
 ## Set up the new PC
 
@@ -124,7 +126,7 @@ Build caches, `node_modules`, `.next`, exported outputs, Gradle caches and emula
 
 ## Next work, in order
 
-1. Diagnose the three Ubuntu Chromium/Playwright installer failures from the linked workflow logs, make the smallest justified fix and rerun meaningful CI. File Hub's Windows workflow already passed.
+1. Keep the four successful workflows green and verify current main before continuing. The Ubuntu runner, Content filter transition and Smart OCR asset-setup CI fixes above are complete; retain all browser checks.
 2. Finish Smart Expense's **exact-final** mobile OCR/review/save smoke on a sufficiently resourced dedicated emulator. Use committed synthetic fixtures. Keep the earlier ART/system ANRs in the evidence until resolved; physical stability is not proven.
 3. Have the owner re-import the original MB image in 0.4.0 after discarding an old uncertain unsaved draft. Confirm amount/date/account manually. Never commit real screenshots, raw OCR, financial details or private vaults.
 4. Continue physical-device/security/accessibility/lifecycle acceptance for the existing previews. Preserve app/storage identities, signing continuity and prior artifacts. All four apps still have acceptance gaps.
@@ -139,9 +141,10 @@ then each target app's AGENTS.md, README and current validation notes.
 The four apps and overview already have separate GitHub repositories on main.
 Preserve existing implementations, storage/package identities, signing continuity,
 private/uncommitted work, and previous artifacts. Use synthetic fixtures only.
-Start by inspecting the three failed Ubuntu Playwright/Chromium install steps;
-do not bypass browser tests. Then finish SmartExpense 0.4.0 exact-final native
-OCR/review/save acceptance using an adequately resourced dedicated emulator.
+All four CI workflows passed at this handoff. Preserve the Ubuntu 24.04 pins,
+Content filter contrast fix, Smart OCR/PDF asset setup, and browser coverage.
+Next finish SmartExpense 0.4.0 exact-final native OCR/review/save acceptance
+using an adequately resourced dedicated emulator.
 Report current evidence separately from older passes and physical-device gaps.
 Keep scope to these four apps; never touch FIORA or expand to other products.
 Do not upload private data, signing files, APKs or new releases implicitly.
